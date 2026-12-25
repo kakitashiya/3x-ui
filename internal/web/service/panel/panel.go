@@ -18,11 +18,11 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mhsanaei/3x-ui/v3/internal/config"
-	"github.com/mhsanaei/3x-ui/v3/internal/logger"
-	"github.com/mhsanaei/3x-ui/v3/internal/util/version"
-	"github.com/mhsanaei/3x-ui/v3/internal/web/global"
-	"github.com/mhsanaei/3x-ui/v3/internal/web/service"
+	"github.com/kakitashiya/3x-ui/v3/internal/config"
+	"github.com/kakitashiya/3x-ui/v3/internal/logger"
+	"github.com/kakitashiya/3x-ui/v3/internal/util/version"
+	"github.com/kakitashiya/3x-ui/v3/internal/web/global"
+	"github.com/kakitashiya/3x-ui/v3/internal/web/service"
 )
 
 // PanelService provides business logic for panel management operations.
@@ -43,7 +43,7 @@ type PanelUpdateInfo struct {
 }
 
 const (
-	panelUpdaterURL      = "https://raw.githubusercontent.com/MHSanaei/3x-ui/main/update.sh"
+	panelUpdaterURL      = "https://raw.githubusercontent.com/kakitashiya/3x-ui/main/update.sh"
 	maxPanelUpdaterBytes = 2 << 20
 	maxPanelReleaseBytes = 2 << 20
 	// devReleaseTag is the fixed-tag rolling pre-release the CI force-moves to the
@@ -76,7 +76,7 @@ func isDockerImage() bool {
 }
 
 var (
-	githubReleaseBaseURL   = "https://api.github.com/repos/MHSanaei/3x-ui/releases"
+	githubReleaseBaseURL   = "https://api.github.com/repos/kakitashiya/3x-ui/releases"
 	downloadPanelUpdaterFn = downloadPanelUpdater
 )
 
